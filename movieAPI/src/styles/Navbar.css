@@ -1,0 +1,44 @@
+.navBar {
+    text-align: center;
+    padding: 10px 20px;
+    font-size: 18px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border-radius: 5px;
+    background-color: #121212;
+}
+
+#homePage {
+    color: yellow;
+    margin: 0.2rem;
+}
+
+#homePage:hover {
+    background-color: gold;
+}
+
+#aboutPage {
+    color: yellow;
+    margin: 0.2rem;
+}
+
+#aboutPage:hover {
+    background-color: gold;
+}
+
+#favoritesPage {
+    color: yellow;
+    margin: 0.2rem;
+}
+
+#favoritesPage:hover {
+    background-color: gold;
+}
+
+#contactPage {
+    color: yellow;
+    margin: 0.2rem;
+}
+
+#contactPage:hover {
+    background-color: gold;
+}
